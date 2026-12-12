@@ -1,0 +1,2 @@
+failed_at,workflow,failed_node,error
+2026-12-06T18:49:36.103+05:30,Vapi - call results,Search Contact,Method not allowed - please check you are using the right HTTP method

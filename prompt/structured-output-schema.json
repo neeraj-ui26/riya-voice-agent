@@ -1,0 +1,102 @@
+{
+  "type": "object",
+  "properties": {
+    "verified": {
+      "type": "boolean",
+      "description": "True if the borrower confirmed identity with the correct last 4 digits"
+    },
+    "right_party": {
+      "type": "string",
+      "enum": [
+        "yes",
+        "wrong_person",
+        "unknown"
+      ]
+    },
+    "disposition": {
+      "type": "string",
+      "enum": [
+        "ptp",
+        "will_pay_on_time",
+        "already_paid_dispute",
+        "hardship",
+        "refused",
+        "callback_requested",
+        "wrong_party",
+        "no_verification"
+      ],
+      "description": "Main outcome of the call"
+    },
+    "ptp_date": {
+      "type": "string",
+      "description": "Promise-to-pay date as YYYY-MM-DD, if given"
+    },
+    "ptp_amount": {
+      "type": "number",
+      "description": "Amount promised, in rupees"
+    },
+    "non_payment_reason": {
+      "type": "string",
+      "enum": [
+        "forgot",
+        "salary_delay",
+        "insufficient_funds",
+        "job_loss",
+        "medical",
+        "dispute",
+        "other",
+        "none"
+      ],
+      "description": "Reason for late payment as stated by the borrower; none if no reason given"
+    },
+    "needs_human": {
+      "type": "boolean",
+      "description": "True ONLY if a person must act: disposition is already_paid_dispute or hardship, the borrower asks for a human or raises a complaint, mentions legal action, or is abusive/distressed. False when the borrower gave a promise to pay (ptp) or will pay on time, even if annoyed or asking not to be called again."
+    },
+    "escalation_reason": {
+      "type": "string",
+      "description": "Why needs_human is true, in one short phrase. Empty if needs_human is false."
+    },
+    "payment_link_sent": {
+      "type": "boolean"
+    },
+    "language": {
+      "type": "string",
+      "enum": [
+        "hindi",
+        "english",
+        "hinglish"
+      ]
+    },
+    "sentiment": {
+      "type": "string",
+      "enum": [
+        "positive",
+        "neutral",
+        "negative",
+        "distressed"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "description": "2-line summary for the collections officer. If the borrower asked for a callback, include the exact day and time they gave. If the speaker was not the borrower, say who it was."
+    },
+    "contact_request": {
+      "type": "string",
+      "enum": [
+        "none",
+        "do_not_call",
+        "call_later",
+        "whatsapp_only"
+      ],
+      "description": "Borrower's request about future contact. do_not_call if they ask not to be called again. This is a contact preference, not an escalation."
+    }
+  },
+  "required": [
+    "verified",
+    "disposition",
+    "needs_human",
+    "contact_request",
+    "summary"
+  ]
+}

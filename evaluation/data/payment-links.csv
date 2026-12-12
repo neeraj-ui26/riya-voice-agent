@@ -1,0 +1,9 @@
+tool_call_id,call_id,loan_last4,amount,channel,payment_link,sent_at
+call_UwQSb7xkKxXGwL35WchzGQ3s,01a24a5e-73d2-7000-b617-158591c627f6,4821.0,4500.0,whatsapp,https://pay.nimbusfinance.example/4821,2026-12-06T08:01:18.376Z
+call_hXAlKJWSXJySZg0cRbFlplGj,01a24b00-4871-7000-9d83-73c77f8c4163,4821.0,4500.0,whatsapp,https://pay.nimbusfinance.example/4821,2026-12-06T10:58:09.551Z
+call_eJmHcfK2D8wwQjRO9OdPRcHe,01a265ee-4923-7000-8048-eef203fa2852,4821.0,4500.0,whatsapp,https://pay.nimbusfinance.example/4821,2026-12-11T16:47:26.790Z
+call_xyrpPNDoSqRhMCrVP4o3CCC3,01a26601-76b9-7000-9280-33e6a9412f03,4821.0,4500.0,whatsapp,https://pay.nimbusfinance.example/4821,2026-12-11T16:49:14.251Z
+call_ryoMX18flDSrsLePraWfT9bd,01a26681-a2e6-7000-a34d-726bc69887dc,4821.0,4500.0,whatsapp,https://pay.nimbusfinance.example/4821,2026-12-11T19:09:42.435Z
+call_lMHOBKyOxwwd68RrVsbxIibE,01a26693-2100-7883-92f5-6222a9b900ab,4821.0,4500.0,sms,https://pay.nimbusfinance.example/4821,2026-12-11T19:28:23.236Z
+call_kwAirIS9bQ0sJQWExQOaoSIR,01a26929-5d5c-7ddd-8e82-2185e4f62bfb,4821.0,4500.0,whatsapp,https://pay.nimbusfinance.example/4821,2026-12-12T07:31:40.522Z
+call_NJZCVyFCsF9PO1ETgqu3Ps1T,01a2692a-bfcf-7aae-a1d8-61c3b56123d6,4821.0,4500.0,sms,https://pay.nimbusfinance.example/4821,2026-12-12T07:33:14.991Z
